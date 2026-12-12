@@ -2,7 +2,7 @@
  * @typedef {Object} Site
  * @property {string} url - The website's URL
  * @property {string} name - The name of the website or its owner
- * @property {string} feed - URL to the website's RSS/Atom feed
+ * @property {string} [feed] - URL to the website's RSS/Atom feed
  */
 
 /** @type {Site[]} */
@@ -36,6 +36,10 @@ const RING = [
     url: "https://josephfattah.com",
     name: "Joseph Liu Fattah",
     feed: "https://josephfattah.com/feed.xml",
+  },
+  {
+    url: "https://samisgrove.com",
+    name: "Sam Isgrove",
   },
 ];
 

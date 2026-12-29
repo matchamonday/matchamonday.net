@@ -41,6 +41,10 @@ const RING = [
     url: "https://samisgrove.com",
     name: "Sam Isgrove",
   },
+  {
+    url: "https://isaacjoshi.com",
+    name: "Isaac Joshi",
+  },
 ];
 
 /**
